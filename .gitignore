@@ -1,0 +1,15 @@
+# Dependencias instaladas por npm
+node_modules/
+
+# Archivos generados durante la compilación
+dist/
+
+# Variables de entorno y credenciales
+.env
+.env.*
+
+# Permitir plantillas de configuración sin secretos
+!.env.example
+
+# Archivos de registro
+*.log
